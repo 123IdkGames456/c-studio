@@ -66,3 +66,5 @@ footer{padding:15px 14px calc(15px + env(safe-area-inset-bottom));gap:8px;flex-w
 .task-mistakes ul{padding-left:20px}.task-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}.task-actions button{min-height:42px}
 .task-note{font-size:10px;color:var(--muted);line-height:1.6;margin-top:12px}
 @media(max-width:760px){.task-layout{grid-template-columns:1fr}.task-list{max-height:260px;grid-template-columns:1fr}.task-workspace{padding:15px}.task-summary article{padding:11px}.task-summary b{font-size:19px}}
+
+.task-check-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:18px}.task-check-row span{font-size:11px;line-height:1.6;color:var(--muted);flex:1}.task-actions button:disabled{opacity:.4;cursor:not-allowed}
