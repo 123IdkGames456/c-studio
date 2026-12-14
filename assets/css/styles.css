@@ -23,3 +23,9 @@ footer{padding:15px 14px calc(15px + env(safe-area-inset-bottom));gap:8px;flex-w
 }
 @media(max-width:380px){header{gap:7px;padding:0 8px}header #saved{display:none}.wrap{padding-left:11px;padding-right:11px}.stats article{padding:11px}.idebar #files button{padding:9px}.CodeMirror{height:44vh}}
 @media(orientation:landscape) and (max-height:500px) and (max-width:900px){.CodeMirror{height:55vh;min-height:180px}.dialog{max-height:86vh}.hero{min-height:0}}
+
+@media(max-width:650px){
+#sidebar{z-index:30}
+#sidebar.show:after{content:"";position:fixed;z-index:-1;top:0;left:100%;width:100vw;height:100dvh;background:#050914a8}
+#menu{position:relative;z-index:31}
+}
