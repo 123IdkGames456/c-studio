@@ -29,3 +29,11 @@ footer{padding:15px 14px calc(15px + env(safe-area-inset-bottom));gap:8px;flex-w
 #sidebar.show:after{content:"";position:fixed;z-index:-1;top:0;left:100%;width:100vw;height:100dvh;background:#050914a8}
 #menu{position:relative;z-index:31}
 }
+
+/* Dedicated mobile sidebar close control */
+#sidebarClose{display:none}
+@media(max-width:650px){
+  #sidebarClose{display:flex;align-items:center;justify-content:center;gap:8px;position:absolute;top:max(17px,env(safe-area-inset-top));right:14px;z-index:2;min-width:44px;min-height:44px;padding:0 11px;border:1px solid var(--line);border-radius:9px;background:#1b2940;color:#fff;font-size:15px;font-weight:700}
+  #sidebarClose span{font-size:11px}
+  #sidebar .brand{padding-right:82px;margin-bottom:28px}
+}
